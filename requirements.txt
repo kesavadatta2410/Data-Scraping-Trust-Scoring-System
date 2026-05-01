@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+newspaper3k
+keybert
+nltk
+scikit-learn
+numpy
+python-dateutil
+langdetect
+youtube-transcript-api

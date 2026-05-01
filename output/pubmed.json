@@ -1,0 +1,36 @@
+[
+  {
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38449840/",
+    "source_type": "pubmed",
+    "author": "Khosravi Mohsen",
+    "published_date": "2024-01-01",
+    "language": "en",
+    "region": "US/Global",
+    "topic_tags": [
+      "intelligence",
+      "thematic analysis",
+      "thematic",
+      "systematic review",
+      "reviews",
+      "systematic",
+      "review",
+      "making healthcare"
+    ],
+    "trust_score": "",
+    "content_chunks": [
+      "Journal: Health services research and managerial epidemiology | Year: 2024 | Citations: 116",
+      "Title: Artificial Intelligence and Decision-Making in Healthcare: A Thematic Analysis of a Systematic Review of Reviews.\n\nAbstract: The use of artificial intelligence (AI), which can emulate human intelligence and enhance clinical results, has grown in healthcare decision-making due to the digitalization effects and the COVID-19 pandemic. The purpose of this study was to determine the scope of applications of AI tools in the decision-making process in healthcare service delivery networks."
+    ],
+    "all_authors": [
+      "Khosravi Mohsen",
+      "Zare Zahra",
+      "Mojtabaeian Seyyed Morteza",
+      "Izadi Reyhane"
+    ],
+    "journal": "Health services research and managerial epidemiology",
+    "doi": "10.1177/23333928241234863",
+    "pmid": "38449840",
+    "medical_disclaimer_presence": true,
+    "citation_count": 116
+  }
+]
